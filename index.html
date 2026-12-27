@@ -382,10 +382,10 @@ a.btn{text-decoration:none}
 <!-- ===== UPDATE NOTE: yangilanish izohini shu yerda tahrirlang ===== -->
 <script id="noteData" type="application/json">
 {
-  "show": true,
+  "show": false,
   "date": "",
-  "uz": "Javoblarda xatolar bo‘lishi mumkin. Ustozingiz bilan tekshirib oling.",
-  "en": "Some answers may be wrong. Please check with your teacher."
+  "uz": "",
+  "en": ""
 }
 </script>
 <dialog id="dlg" aria-labelledby="dlgT" aria-describedby="dlgP"><div class="dlg-b"><div class="dlg-i" id="dlgI" aria-hidden="true"></div><h2 id="dlgT"></h2><p id="dlgP"></p>
@@ -451,7 +451,7 @@ pinLbl:'PIN',pinEnter:'Enter',pinWrong:'Wrong PIN.',pinPh:'New PIN (4+ character
 aSqPh:'Search questions and options to edit',fMod:'Modified',fFlag:'To check',tagMod:'Modified',tagNew:'New',ansLbl:'Answer: {0}',aFlag:'Mark for check',
 editQ:'Edit question {0}',newQ:'New question',lblQ:'Question text',lblOpt:'Option {0}',lblCorr:'Correct',eSave:'Save',eSaveNext:'Save and next',eBack:'Back to list',eDel:'Delete question',eReset:'Restore original',eFlagT:'Mark for check',
 errQ:'Question text cannot be empty.',errOpt:'Fill in options A–D (E and F are optional).',errCorr:'Select at least one correct answer.',aSaved:'Saved.',aDeleted:'Question deleted.',aRestored:'Original restored.',aImported:'Imported {0} questions.',aAdded:'Question added.',delQ2:'Delete question {0}? This cannot be undone.',
-noteTitle:'Note',finishHere:'Finish here',fhQ:'Finish here? Results will be based on the first {0} of {1} questions (up to your last answered question). Unanswered questions in this range count as skipped.',fhNone:'Answer at least one question first.',partialNote:'Finished early: results are based on the first {0} of {1} questions.',partialTag:'partial',aProfile:'Student profile',aExit:'Exit profile',aSearch:'Search all questions',aFMinus:'Decrease font size',aFPlus:'Increase font size',aTheme:'Toggle theme',aDel:'Delete profile'},
+noteTitle:'Update',finishHere:'Finish here',fhQ:'Finish here? Results will be based on the first {0} of {1} questions (up to your last answered question). Unanswered questions in this range count as skipped.',fhNone:'Answer at least one question first.',partialNote:'Finished early: results are based on the first {0} of {1} questions.',partialTag:'partial',aProfile:'Student profile',aExit:'Exit profile',aSearch:'Search all questions',aFMinus:'Decrease font size',aFPlus:'Increase font size',aTheme:'Toggle theme',aDel:'Delete profile'},
 uz:{allSubj:'Barcha fanlar',yQuit:'Chiqish',yDel:'O‘chirish',yClear:'Tozalash',yGo:'Davom etish',yRetake:'Qayta ishlash',okBtn:'OK',title:'Yakuniy nazorat',modeC:'C rejim: (?) belgili savollar',modeCd:'Javobi taxminiy bo‘lgan {0} ta savol. To‘g‘ri javoblar sariq rangda ko‘rsatiladi.',goQ:'{0} ta savolni boshlash',mode_qmark:'(?) belgili savollar',lblU:'Manbada (?) belgili (C rejimga kiradi)',pdfDl:'Javoblar bankini PDF formatda yuklab olish',bankNo:'Bankdagi {0}-savol',expl:'Izoh',lblExp:'Izoh (ixtiyoriy)',approx:'Taxminiy javob',
 apNote:'Sariq rangdagi javoblar taxminiy: {0} ta savol ({1} tasi (?) belgili, {2} tasida kafedra kaliti shubhali).',lblAp:'Javobi taxminiy (sariq rangda chiqadi)',lblOptOpt:'{0} variant (ixtiyoriy)',errOpt5:'F variantdan oldin E variantni to‘ldiring.',
 subtitle:'Mediasavodxonlik va axborot madaniyati · Yakuniy nazorat · {0} ta savol',
@@ -479,7 +479,7 @@ pinLbl:'PIN-kod',pinEnter:'Kirish',pinWrong:'PIN-kod noto‘g‘ri.',pinPh:'Yang
 aSqPh:'Tahrirlash uchun savol va variantlarni qidirish',fMod:'O‘zgartirilganlar',fFlag:'Tekshirish uchun',tagMod:'O‘zgartirilgan',tagNew:'Yangi',ansLbl:'Javob: {0}',aFlag:'Tekshirish uchun belgilash',
 editQ:'{0}-savolni tahrirlash',newQ:'Yangi savol',lblQ:'Savol matni',lblOpt:'{0} variant',lblCorr:'To‘g‘ri',eSave:'Saqlash',eSaveNext:'Saqlash va keyingisi',eBack:'Ro‘yxatga qaytish',eDel:'Savolni o‘chirish',eReset:'Asl holiga qaytarish',eFlagT:'Tekshirish uchun belgilash',
 errQ:'Savol matni bo‘sh bo‘lishi mumkin emas.',errOpt:'A–D variantlarni to‘ldiring (E va F ixtiyoriy).',errCorr:'Kamida bitta to‘g‘ri javobni belgilang.',aSaved:'Saqlandi.',aDeleted:'Savol o‘chirildi.',aRestored:'Asl holi tiklandi.',aImported:'{0} ta savol import qilindi.',aAdded:'Savol qo‘shildi.',delQ2:'{0}-savol o‘chirilsinmi? Bu amalni ortga qaytarib bo‘lmaydi.',
-noteTitle:'Eslatma',finishHere:'Shu yerda yakunlash',fhQ:'Shu yerda yakunlaysizmi? Natija {1} ta savoldan birinchi {0} tasi bo‘yicha hisoblanadi (oxirgi javob bergan savolingizgacha). Bu oraliqdagi javobsiz savollar o‘tkazib yuborilgan hisoblanadi.',fhNone:'Avval kamida bitta savolga javob bering.',partialNote:'Test oldinroq yakunlandi: natija {1} ta savoldan birinchi {0} tasi bo‘yicha hisoblangan.',partialTag:'qisman',aProfile:'Talaba profili',aExit:'Profildan chiqish',aSearch:'Barcha savollardan qidirish',aFMinus:'Shriftni kichraytirish',aFPlus:'Shriftni kattalashtirish',aTheme:'Mavzuni almashtirish',aDel:'Profilni o‘chirish'}
+noteTitle:'Yangilanish',finishHere:'Shu yerda yakunlash',fhQ:'Shu yerda yakunlaysizmi? Natija {1} ta savoldan birinchi {0} tasi bo‘yicha hisoblanadi (oxirgi javob bergan savolingizgacha). Bu oraliqdagi javobsiz savollar o‘tkazib yuborilgan hisoblanadi.',fhNone:'Avval kamida bitta savolga javob bering.',partialNote:'Test oldinroq yakunlandi: natija {1} ta savoldan birinchi {0} tasi bo‘yicha hisoblangan.',partialTag:'qisman',aProfile:'Talaba profili',aExit:'Profildan chiqish',aSearch:'Barcha savollardan qidirish',aFMinus:'Shriftni kichraytirish',aFPlus:'Shriftni kattalashtirish',aTheme:'Mavzuni almashtirish',aDel:'Profilni o‘chirish'}
 };
 let lang=store.get('ms-lang');
 if(lang!=='en'&&lang!=='uz')lang='uz';
