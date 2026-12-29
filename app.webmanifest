@@ -1,0 +1,37 @@
+{
+ "id": "/media-literacy-final/",
+ "name": "Mediasavodxonlik va axborot madaniyati",
+ "short_name": "Media",
+ "lang": "uz",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "theme_color": "#c9570a",
+ "background_color": "#ffe6cf",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icons/icon-mask-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "icons/icon-mask-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
